@@ -106,11 +106,11 @@
     - "<em>15+ peer-reviewed publications &nbsp;·&nbsp; 3 patents &nbsp;·&nbsp; 880+ citations &nbsp;·&nbsp; h-index: 10</em>"
     - <strong>AAAI 2027</strong> (13.2% accept. rate) — What Limits Few-Step Diffusion Bridge Sampling? (HOBS).
     - <strong>CVPR 2026 (×2)</strong> — DBMSolver for image-to-image translation (Main, 25.42% accept. rate) and FALCON for event-intensity depth estimation (Findings).
-    - <strong>US Patent 2025 &amp; Korea Patent 2024-0193383</strong> — Method and apparatus for analyzing pathological slide images (Lunit).
-    - <strong>Korea Patent 2024-0018904</strong> — Method and apparatus for analyzing IHC stained images using an AI model (Lunit).
+    - '<strong>US Patent 12,725,434 B2 (Granted Sep 2026) &amp; US20260369085A1 (Cont., Nov 2026) / KR 2024-0193383</strong> — Method and apparatus for analyzing pathological slide images (Lunit). [<a href="https://patents.google.com/patent/US12725434B2/en">US Granted</a> | <a href="https://patents.google.com/patent/US20260369085A1/en">US Cont.</a> | <a href="/assets/pdf/Patent_US12725434B2_Lunit_WSI_2026.pdf">US Granted PDF</a> | <a href="/assets/pdf/Patent_US20260369085A1_Lunit_WSI_2026.pdf">US Cont. PDF</a> | <a href="/assets/pdf/Patent_KR_2024-0193383_Lunit_WSI.pdf">KR PDF</a>]'
+    - '<strong>Korea Patent 2024-0018904 (2024)</strong> — Method and apparatus for analyzing IHC stained images using an AI model (Lunit). [<a href="/assets/pdf/Patent_KR_2024-0018904_Lunit_IHC.pdf">PDF</a>]'
     - <strong>Nature npj Precision Oncology 2024</strong> (IF 6.8) — Universal immunohistochemistry analyzer across immunostains and cancer types.
     - <strong>CVPR 2022, ICCV 2021</strong> — Event cameras for stereo depth estimation and event-intensity sensor fusion.
-    - <strong>Korea Patent 102366187 (2020)</strong> — Method and apparatus for generating super-resolved intensity images (GIST).
+    - '<strong>Korea Patent 10-2366187 (Granted 2022, filed 2020)</strong> — Method and apparatus for generating super-resolved intensity images (GIST). [<a href="/assets/pdf/Patent_KR_102366187_GIST_2022.pdf">PDF</a>]'
     - <strong>CVPR 2020 (Oral, top 5%), TPAMI 2021</strong> (IF 24.31) — E2SRI: Learning to super-resolve intensity images from events.
     - <strong>CVPR 2019, IJCV 2021</strong> (IF 11.54) — Event-based HDR image reconstruction and high frame rate video generation.
 
