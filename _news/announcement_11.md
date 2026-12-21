@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Serving as **Lead Organizer** for *The ICML Chess Club: Blitz, Bullet, and Over-the-Board Networking* (**ICML 2026** Social) and **Program Committee** for [MISO @ MICCAI 2026](https://sites.google.com/view/miso2026/program-committee?authuser=0).
+Serving as **Lead Organizer** for _The ICML Chess Club: Blitz, Bullet, and Over-the-Board Networking_ (**ICML 2026** Social) and **Program Committee** for [MISO @ MICCAI 2026](https://sites.google.com/view/miso2026/program-committee?authuser=0).

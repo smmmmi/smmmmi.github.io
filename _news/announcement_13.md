@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper [*"What Limits Few-Step Diffusion Bridge Sampling?"*](https://openreview.net/forum?id=w590UPtWw8) was accepted to **AAAI 2027** (13.2% acceptance rate)! Code is available on [GitHub](https://github.com/snumprlab/hobs).
+Our paper [_"What Limits Few-Step Diffusion Bridge Sampling?"_](https://openreview.net/forum?id=w590UPtWw8) was accepted to **AAAI 2027** (13.2% acceptance rate)! Code is available on [GitHub](https://github.com/snumprlab/hobs).
