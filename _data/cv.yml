@@ -5,163 +5,191 @@
     Computer Vision (Neuromorphic / Generative AI) and Clinical Pathology.
     Proven record guiding R&amp;D from theory to deployment (Lunit SCOPE).
     Skilled in building cross-functional teams, managing IP portfolios
-    (3 patents), and publishing in top-tier venues (CVPR, TPAMI,
-    Nature npj). Seeking to leverage deep expertise and strategic vision
-    as CTO, VP of AI Research, or Principal Investigator.
+    (3 patents), and publishing in top-tier venues (CVPR, AAAI, TPAMI, IJCV,
+    Nature npj Precision Oncology). Seeking to leverage deep expertise and
+    strategic vision as CTO, VP of AI Research, or Principal Investigator.
 
 - title: Interests
   type: list
   contents:
-    - Computational Pathology (Cell Detection, Tissue Segmentation, Sub-cell Models).
+    - Generative Models (Diffusion-based, Solvers, Bridging, CTMs, Flow matching, and GANs).
     - Event-based (Neuromorphic) Cameras/Vision (Reconstruction, Super-resolution, Depth/Flow estimation).
-    - Super-resolution (RNNs for Event-cameras, weighted patches for Facial images).
-    - Generative Models (Diffusion-based, Bridging, CTMs, Flow matching, and GANs).
+    - Computational Pathology (Cell Detection, Tissue Segmentation, Sub-cell Models).
+    - Super-resolution (RNNs for Event-cameras, weighted patches for Facial images, Diffusion models).
 
 - title: Core Competencies
   type: nested_list
   contents:
     - title: Technical Leadership
       items:
-        - R&D Strategy
-        - Product Roadmap Execution
-        - Cross-functional Team Management
-        - Tech Transfer & Commercialization
+        - R&D Strategy & Strategic Vision
+        - Product Roadmap & Performance Management
+        - Cross-functional Team & Organizational Leadership
+        - Innovation, Change Management & Commercialization
     - title: AI Specializations
       items:
-        - Generative Models (Diffusion / GANs / Flow Matching)
-        - Event-based Vision
-        - Computational Pathology
-        - Medical Image Analysis
-        - 3D Depth Estimation
-        - Super-resolution
+        - Generative Models (Diffusion / Solvers / Bridging / CTMs / Flow Matching / GANs)
+        - Event-based (Neuromorphic) Vision & Spiking Neural Networks
+        - Computational Pathology & Medical Image Analysis
+        - 3D Depth Estimation & Super-resolution
     - title: Business & Ops
       items:
-        - Startup Incubation (OASIS Program)
-        - IP Strategy
-        - Stakeholder Engagement
-        - Venture Fundraising Support
+        - Startup Incubation & Commercialization (OASIS Program — Modules 1, 2, 4, 5)
+        - IP Strategy (3 Patents)
+        - Fundraising, Partnerships & Stakeholder Engagement
 
 - title: Experience
   type: time_table
   contents:
-    - title: Postdoctoral Research Fellow
-      institution: Seoul National University (SNU)
-      location: Seoul, South Korea
+    - title: Postdoctoral Research Fellow (InnoCORE & Visiting Researcher)
+      institution: DGIST-ISL / KAIST-VI / Seoul National University (SNU MPR Lab & ASRI)
+      location: Daegu & Seoul, South Korea
       year: Mar 2024 — Present
       description:
-        - Lead researcher for advanced AI projects, including the prestigious government-funded InnoCORE Program (commencing Sep 2025) bridging SNU, KAIST, and DGIST; spearheading R&D in Generative AI and Neuromorphic Vision.
-        - "Research focus: next-generation generative models for image-to-image translation and spiking neural networks for depth estimation from event cameras."
-        - "Leadership: mentoring graduate students and collaborating across SNU-MPR, KAIST-VI, and DGIST-CVL — 2 CVPR + 1 under review in the first year."
-        - "Technical impact: advanced methods for efficient image-to-image translation requiring minimal compute resources and fewer evaluations."
-        - "Global AI strategy: directed a 9-month high-impact AI residency at MUI-MISP (see below)."
+        - "Primary appointment (Jan 2026 — Present): Full-time Postdoctoral Fellow at DGIST-ISL under South Korea's InnoCORE (Innovation + Core Researchers) program, following InnoCORE hosting at KAIST-VI (Sep — Dec 2025)."
+        - "SNU affiliation (Mar 2024 — Present): Continuing on-site as Visiting Researcher at SNU Machine Perception & Reasoning (MPR) Lab (part-time until Feb 2025, full-time from Mar 2025) and ASRI (since Mar 2025)."
+        - "Research focus: Image-to-image translation with diffusion models, depth estimation with event cameras using spiking neural networks, and versatile incremental learning."
+        - "Output & mentoring: Mentored M.S. students; 3 published papers (AAAI 2027, CVPR 2026 Main, CVPR 2026 Findings) and 2 ongoing submissions."
+        - "Open-source releases: github.com/snumprlab/{hobs, dbmsolver, falcon}."
 
-    - title: Visiting Researcher (Strategic AI Residency)
+    - title: Visiting PostDoc Researcher (Strategic AI Residency)
       institution: Medical University of Isfahan (MUI-MISP)
       location: Isfahan, Iran
       year: Jun 2024 — Feb 2025
       description:
-        - Medical AI alignment while maintaining concurrent remote research with SNU.
-        - "Curriculum: designed and delivered the university's first 'AI in Ophthalmology' and related AI curricula for medical practitioners and faculty."
-        - "Advisory: primary technical advisor to faculty and medical students on AI integration in clinical workflows (ophthalmology, pathology, cardiology)."
+        - Medical Image and Signal Processing Center residency maintained concurrently with remote SNU research.
+        - "Systems & software: Built semi-automated data labeling systems, deep learning models, and medical analysis software."
+        - "Curriculum & teaching: Conducted AI courses for university professors and medical experts; designed and taught university curricula for AI in Ophthalmology."
 
     - title: Team Leader & Senior Research Scientist (Oncology AI)
       institution: Lunit Inc.
       location: Seoul, South Korea
       year: Jun 2021 — Mar 2024
       description:
-        - "Product leadership: directed the specialized R&D unit contributing to the Lunit SCOPE suite; influenced 4 of 8 product development cycles, translating research models into CE-marked clinical tools and pharma-ready workflows."
-        - "Strategic innovation: conceptualized and co-developed 'Universal IHC' models (Nature npj Precision Oncology 2024), generalizing cancer cell classification across cancer types and immunostains; later extended with sub-cellular segmentation (patent)."
-        - "Performance engineering: core algorithms for cell detection, tissue segmentation, IO and PD-L1, achieving state-of-the-art performance in internal evaluations and external pharma pilots."
-        - "Cross-functional management: aligned technical roadmaps with business goals across Pathology, Biomedical Engineering, Product, and Business Development."
-        - "IP & eminence: 2 patents (KR/US) and active academic presence via publications, abstracts, and seminars."
+        - "Product leadership: Led 3–4 researchers (Team Leader, Mar 2023 — Mar 2024) delivering oncology AI models in clinical workflows, influencing 4 of 8 product development cycles."
+        - "Strategic innovation: Conceptualized and co-developed Universal IHC models (Nature npj Precision Oncology 2024), sub-cellular models (2 patents), WSI synthesis, and end-point mutations."
+        - "Performance engineering: Deep-learning cell detection and tissue segmentation models for Lunit SCOPE (IO, PD-L1) and UIHC, plus pharma-requested models and bakeoffs."
+        - "Cross-functional & community leadership: Collaborated across pathology, biomedical engineering, product engineering, and business development; led study groups and weekly research seminars; served on the Lunit Research/Tech Interview Committee (2021–2024)."
+        - "IP & publications: 4 journals, 4 conference abstracts, 2 patents (US/KR), and MICCAI challenge organization."
 
     - title: Research Assistant (Ph.D. Candidate)
       institution: Gwangju Institute of Science and Technology (GIST)
       location: Gwangju, South Korea
-      year: Sep 2015 — Jun 2021
+      year: Sep 2015 — Aug 2021
       description:
-        - Pioneered novel event-based vision architectures for image reconstruction, super-resolution, and depth estimation.
-        - "Achievement: Ranked #1 globally in the CVPR Workshop Event-based Vision Competition (2021)."
-        - "Collaboration: led cross-lab and international collaborations resulting in high-impact publications in TPAMI, IJCV, and CVPR (including an oral presentation)."
-
-- title: Honors & Awards
-  type: list
-  contents:
-    - Presidential Excellence Award — Best Ph.D. Dissertation, GIST (2021)
-    - 1st Place, CVPR Workshop Event-based Vision Competition (2021)
-    - Outstanding Research Assistant Award, GIST (2020)
-
-- title: Professional Service & Leadership
-  type: nested_list
-  contents:
-    - title: Reviewer
-      items:
-        - CVPR, ECCV, ICCV, ICML, MICCAI, IJCV, and IEEE Transactions
-        - "Technical Reviewer: Gold — ICML 2026"
-    - title: Challenge Organizer
-      items:
-        - OCELOT — Cell Detection from Cell-Tissue Interaction (MICCAI 2023)
-        - Advances in Neuromorphic Vision (ICME 2024)
-    - title: Entrepreneurship
-      items:
-        - Pitched at <strong>COMEUP 2025</strong> (Korea's flagship startup conference, Seoul, Dec 2025) with <strong>Seoul Startup Society</strong>
-        - OASIS Program (Korea) — startup creation, commercialization, entrepreneurship (Modules 1, 2, 4, 5)
-        - Architecting early-stage ventures — <em>Jichim AI</em> (career navigation &amp; potential mapping) and <em>Seoul Loop</em> (hyper-local fashion micro-rental)
-    - title: Open Source
-      items:
-        - Maintained widely referenced GitHub repositories from CVPR/TPAMI papers (e.g., E2SRI and event-based stereo depth codebases — 50+ stars combined)
+        - Pioneered event-based vision architectures for image reconstruction, super-resolution, and stereo depth estimation.
+        - "Achievement: Ranked #1 in the CVPRW Event-based Vision Competition (2021) and awarded the Excellent Research Award (우수연구상)."
+        - "Output & mentoring: Top-tier journals (TPAMI, IJCV), conferences (CVPR including 1 Oral, ICCV), 1 patent, mentored M.S. students, and open-sourced highly referenced repositories (e2sri, se-cff)."
 
 - title: Education
   type: time_table
   contents:
-    - title: Ph.D. in Electrical Engineering & Computer Science (AI Track)
+    - title: Ph.D. in Electrical Engineering & Computer Science
       institution: Gwangju Institute of Science and Technology (GIST)
-      location: South Korea
-      year: 2021
+      location: Gwangju, South Korea
+      year: 2015 — 2021
       description:
-        - Distinction — Presidential Excellence Award (Best Dissertation)
-        - Advisors — Prof. Jonghyun Choi (GIST, now at SNU) & Prof. Kuk-Jin Yoon (KAIST)
-    - title: M.Sc. in Electrical Engineering
-      institution: Hakim Sabzevari University
-      location: Iran
-      year: 2014
+        - "Dissertation: Event-based vision: Image reconstruction, Super-resolution, Depth estimation."
+        - "Distinction: Excellent Research Award (우수연구상) — Acting President, GIST (2021)."
+        - "Advisors: Prof. Jonghyun Choi (GIST, now at SNU) & Prof. Kuk-Jin Yoon (KAIST)."
+    - title: M.Sc. in Electrical Engineering and Electronics
+      institution: Hakim Sabzevari University (Sabzevar Tarbiat Moallem University)
+      location: Sabzevar, Iran
+      year: 2009 — 2011
       description:
-        - "Thesis: Facial Image Super-Resolution Using Weighted Patch Pairs"
-        - Advisors — Prof. Javad Haddadnia & Prof. Payman Moallem
+        - "Thesis: Facial Image Super-Resolution Using Weighted Patch Pairs."
+        - "Advisors: Prof. Javad Haddadnia (Hakim Sabzevari Univ.) & Prof. Payman Moallem (Univ. of Isfahan)."
 
 - title: Selected Publications & Patents
   type: list
   contents:
-    - "<em>Total citations: 750+ &nbsp;·&nbsp; h-index: 10</em>"
-    - <strong>CVPR 2026 (×2)</strong> — Diffusion models for image translation (Main) and Event Cameras with SNN for depth (Findings).
-    - <strong>US Patent 2025</strong> — Method and Apparatus for Analyzing Pathological Slide Images (Lunit).
-    - <strong>Korea Patent 2024</strong> — AI Model for IHC Stained Image Analysis (Lunit).
-    - <strong>Nature npj Precision Oncology 2024</strong> (IF 8.0) — AI-driven Universal Immunohistochemistry analyzer.
-    - <strong>CVPR 2022, ICCV 2021</strong> — Event Cameras for depth estimation and sensor fusion.
-    - <strong>Korea Patent 2020</strong> — Method and Apparatus for Generating Super-Resolved Intensity Images (GIST).
-    - <strong>CVPR 2020 (Oral, top 5%), TPAMI 2021</strong> (IF 24.31) — Event Cameras for image generation and super-resolution.
-    - <strong>CVPR 2019, IJCV 2021</strong> (IF 13.37) — Event Cameras for high dynamic range and high frame rate video generation.
+    - "<em>15+ peer-reviewed publications &nbsp;·&nbsp; 3 patents &nbsp;·&nbsp; 880+ citations &nbsp;·&nbsp; h-index: 10</em>"
+    - <strong>AAAI 2027</strong> (13.2% accept. rate) — What Limits Few-Step Diffusion Bridge Sampling? (HOBS).
+    - <strong>CVPR 2026 (×2)</strong> — DBMSolver for image-to-image translation (Main, 25.42% accept. rate) and FALCON for event-intensity depth estimation (Findings).
+    - <strong>US Patent 2025 &amp; Korea Patent 2024-0193383</strong> — Method and apparatus for analyzing pathological slide images (Lunit).
+    - <strong>Korea Patent 2024-0018904</strong> — Method and apparatus for analyzing IHC stained images using an AI model (Lunit).
+    - <strong>Nature npj Precision Oncology 2024</strong> (IF 6.8) — Universal immunohistochemistry analyzer across immunostains and cancer types.
+    - <strong>CVPR 2022, ICCV 2021</strong> — Event cameras for stereo depth estimation and event-intensity sensor fusion.
+    - <strong>Korea Patent 102366187 (2020)</strong> — Method and apparatus for generating super-resolved intensity images (GIST).
+    - <strong>CVPR 2020 (Oral, top 5%), TPAMI 2021</strong> (IF 24.31) — E2SRI: Learning to super-resolve intensity images from events.
+    - <strong>CVPR 2019, IJCV 2021</strong> (IF 11.54) — Event-based HDR image reconstruction and high frame rate video generation.
+
+- title: Honors & Awards
+  type: list
+  contents:
+    - Excellent Research Award (우수연구상) — for excellent papers during the Ph.D., Acting President, GIST (2021).
+    - Rank #1, CVPRW Event-based Vision Competition for depth estimation from event cameras (2021).
+    - Research Assistant (RA) Scholarship for outstanding Ph.D. research — Dean of EECS, GIST (2020).
+    - Doctoral Consortiums — IEEE CVPR (2020, Virtual) and KCCV (2020, Korea).
+    - Best Paper Awards — KSC (2019, Korea) and IPIU Bronze (2019, Korea).
+    - Scholarships — Korean Government (2015–2019), Global University Project (2015), Iranian Government Scholarship (2009–2011).
+
+- title: Professional Service & Leadership
+  type: nested_list
+  contents:
+    - title: Reviewer Recognition & Peer Review
+      items:
+        - "Top Reviewer — NeurIPS 2026 (Complimentary Conference Registration)"
+        - "Gold Reviewer — ICML 2026 (Complimentary Conference Registration)"
+        - "Reviewer for CVPR, NeurIPS, ECCV, ICCV, ICML, ICRA, MICCAI; Springer: IJCV; IEEE: MIP, TIM, TCI, PAMI; IET: IP"
+    - title: Conference, Challenge & Editorial Roles
+      items:
+        - "Lead Organizer — The ICML Chess Club: Blitz, Bullet, and Over-the-Board Networking (ICML 2026 Social)"
+        - "Program Committee — Medical Imaging Analysis for Spatial Omics (MISO), MICCAI 2024 & 2026"
+        - "Challenge Organizer — Advances in Neuromorphic Vision (ICME 2024)"
+        - "Volume Editor — MICCAI 2023 Satellite Events Proceedings (Springer LNCS 2024)"
+        - "Challenge Organizer — OCELOT 2023: Cell Detection from Cell-Tissue Interaction (MICCAI 2023)"
+        - "First Manager — IEEE Young Professionals Affinity Group, Gwangju, Korea (2016)"
+    - title: Entrepreneurship & Industry Committees
+      items:
+        - "Pitched at <strong>COMEUP 2025</strong> (Korea's flagship startup conference, Seoul, Dec 2025) with <strong>Seoul Startup Society</strong>"
+        - "OASIS Program (Korea) — startup creation, commercialization, and entrepreneurship (Modules 1, 2, 4, 5)"
+        - "Lunit Research/Tech Interview Committee (2021–2024)"
+        - "Architecting early-stage ventures — <em>Jichim AI</em> (career navigation &amp; potential mapping) and <em>Seoul Loop</em> (hyper-local fashion micro-rental)"
+    - title: Open Source
+      items:
+        - "Maintained widely referenced GitHub repositories from CVPR/TPAMI/AAAI papers: se-cff (52⭐), e2sri (50⭐), dbmsolver (10⭐), hobs (2⭐), and falcon (2⭐) — 115+ stars combined"
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: AI Curricula Instructor for Medical Practitioners
+      institution: Medical University Programs & Clinical Workshops
+      year: 2024 — Present
+      description:
+        - Designed and taught AI curricula for medical practitioners across ophthalmology, pathology, cardiology, dentistry, and pharmacy.
+    - title: Teaching Assistant
+      institution: Gwangju Institute of Science and Technology (GIST)
+      location: South Korea
+      year: Spring 2017 & Spring 2020
+      description:
+        - Visual Recognition and Reasoning (Spring 2020).
+        - Digital Signal Processing (Spring 2017).
+    - title: Lecturer
+      institution: Azad University
+      location: Iran
+      year: Fall 2011 — Spring 2013
+      description:
+        - Electronic circuits and 6 laboratory courses.
 
 - title: Technical & Managerial Skills
   type: nested_list
   contents:
-    - title: Core AI Stack
+    - title: Core AI Stack & Libraries
       items:
-        - PyTorch, TensorFlow, OpenCV
-        - Generative Models (Diffusion, GANs, Flow Matching)
+        - PyTorch, OpenCV, TensorFlow, Keras
+        - Generative Models (Diffusion, Solvers, Bridging, CTMs, Flow Matching, GANs)
         - Spiking Neural Networks
-        - Copilot / Claude
-    - title: Development
+    - title: Languages & Tools
       items:
-        - Python, C++, MATLAB
-        - Docker, Linux, CUDA, Git
-        - GCP, VastAI
-    - title: Management
+        - Python, MATLAB, C++, Bash
+        - GNU Linux, Google GCP, CUDA (GPU), Docker, ROS, Git, Meshlab, LaTeX
+    - title: Management & Collaboration
       items:
-        - Agile / Jira, Confluence, Notion
-        - Strategic Roadmap Planning
+        - Confluence, Jira, Notion
+        - Strategic Vision, Roadmap & Performance Management
     - title: Languages
       items:
-        - English (Bilingual / Fluent)
+        - English (Bilingual fluency)
         - Farsi (Native)
-        - Korean (Intermediate — KIIP Level 3 completed)
+        - Korean (Intermediate)
