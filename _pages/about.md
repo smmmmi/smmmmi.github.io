@@ -35,7 +35,7 @@ social: true # includes social icons at the bottom of the page
 
 `Industry Experience after PhD`
 
-<span class="affiliation-chip aff-lunit">Lunit</span> &nbsp; As a Senior Research Scientist and Team Leader at [Lunit](https://www.lunit.io/en)'s Oncology AI group (Jun 2021 – Mar 2024), I led 3–4 researchers delivering oncology AI models in clinical workflows (SCOPE IO, PD-L1, and Universal IHC), influencing 4 of 8 product development cycles. Our collaborative efforts led to prestigious awards, impactful research papers (including *Nature npj Precision Oncology*), and two patents. Though our team was titled model-centric, I further thrive on exploring data-centric and engineering-centric approaches to advance the field.
+<span class="affiliation-chip aff-lunit">Lunit</span> &nbsp; As a Senior Research Scientist and Team Leader at [Lunit](https://www.lunit.io/en)'s Oncology AI group (Jun 2021 – Mar 2024), I led 3–4 researchers delivering oncology AI models in clinical workflows (SCOPE IO, PD-L1, and Universal IHC), influencing 4 of 8 product development cycles. Our collaborative efforts led to prestigious awards, impactful research papers (including _Nature npj Precision Oncology_), and two patents. Though our team was titled model-centric, I further thrive on exploring data-centric and engineering-centric approaches to advance the field.
 
 `Academic Journey`
 
@@ -48,7 +48,7 @@ My north star is enhancing business efficiency and ensuring sustainable growth i
 
 - **Top Reviewer** — **NeurIPS 2026** (Complimentary Conference Registration).
 - **Technical Reviewer: Gold** — International Conference on Machine Learning (**ICML**), 2026 (Complimentary Conference Registration).
-- **Lead Organizer** — *The ICML Chess Club: Blitz, Bullet, and Over-the-Board Networking* (**ICML 2026** Social).
+- **Lead Organizer** — _The ICML Chess Club: Blitz, Bullet, and Over-the-Board Networking_ (**ICML 2026** Social).
 - **Reviewer** for **CVPR, NeurIPS, ECCV, ICCV, ICML, ICRA, MICCAI, Springer IJCV, IEEE Transactions (TPAMI, TCI, TIM, MIP)**, and **IET IP**.
 - **Program Committee** — [Medical Imaging Analysis for Spatial Omics (MISO)](https://sites.google.com/view/miso2026/program-committee?authuser=0) (**MICCAI 2024 & 2026**).
 - **Challenge Organizer** — [OCELOT 2023](https://ocelot2023.grand-challenge.org/organizers/) (MICCAI 2023) and [Advances in Neuromorphic Vision](https://2024.ieeeicme.org/special-sessions/#:~:text=Mohammad%20Mostafavi.%20Lunit%20Inc.%2C%20South%20Korea) (ICME 2024).
