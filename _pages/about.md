@@ -35,11 +35,11 @@ social: true # includes social icons at the bottom of the page
 
 `Industry Experience after PhD`
 
-<span class="affiliation-chip aff-lunit">Lunit</span> &nbsp; As a Senior Research Scientist and Team Leader at [Lunit](https://www.lunit.io/en)'s Oncology AI group (Jun 2021 – Mar 2024), I led 3–4 researchers delivering oncology AI models in clinical workflows (SCOPE IO, PD-L1, and Universal IHC), influencing 4 of 8 product development cycles. Our collaborative efforts led to prestigious awards, impactful research papers (including _Nature npj Precision Oncology_), and two patents. Though our team was titled model-centric, I further thrive on exploring data-centric and engineering-centric approaches to advance the field.
+<span class="affiliation-chip aff-lunit">Lunit</span> &nbsp; As a Senior Research Scientist and Team Leader at [Lunit](https://www.lunit.io/en)'s Oncology AI group (Jun 2021 – Mar 2024), I led 3–4 researchers delivering oncology AI models in clinical workflows (SCOPE IO, PD-L1, and Universal IHC), influencing 4 of 8 product development cycles. Our collaborative efforts led to prestigious awards, impactful research papers (including _Nature npj Precision Oncology_), and two patent families (including a **granted US patent**, `US 12,725,434 B2`, plus a pending US continuation). Though our team was titled model-centric, I further thrive on exploring data-centric and engineering-centric approaches to advance the field.
 
 `Academic Journey`
 
-<span class="affiliation-chip aff-gist">GIST</span> <span class="affiliation-chip aff-kaist">KAIST</span> &nbsp; During my Ph.D. research at [GIST](https://www.gist.ac.kr/en/main.html) (and [KAIST](https://www.kaist.ac.kr/en/)), I deeply explored many exciting applications of [event cameras](https://en.wikipedia.org/wiki/Event_camera) (event-based vision). My work spanned areas such as image reconstruction, super-resolution, and stereo depth estimation. Recognized at top conferences (CVPR, ICCV — including a CVPR Oral), my findings have been published in esteemed journals (TPAMI, IJCV) and a patent.
+<span class="affiliation-chip aff-gist">GIST</span> <span class="affiliation-chip aff-kaist">KAIST</span> &nbsp; During my Ph.D. research at [GIST](https://www.gist.ac.kr/en/main.html) (and [KAIST](https://www.kaist.ac.kr/en/)), I deeply explored many exciting applications of [event cameras](https://en.wikipedia.org/wiki/Event_camera) (event-based vision). My work spanned areas such as image reconstruction, super-resolution, and stereo depth estimation. Recognized at top conferences (CVPR, ICCV — including a CVPR Oral), my findings have been published in esteemed journals (TPAMI, IJCV) and a granted Korean patent (`KR 10-2366187`).
 
 `My Mission`
 My north star is enhancing business efficiency and ensuring sustainable growth in every project I undertake. I am passionate about contributing to AI for humanitarian causes, working to save lives, alleviate suffering, and uphold human dignity.
@@ -55,5 +55,11 @@ My north star is enhancing business efficiency and ensuring sustainable growth i
 - **Volume Editor** — [MICCAI 2023 Satellite Events Proceedings](https://link.springer.com/book/10.1007/978-3-031-55088-1) (Springer LNCS 2024).
 - **1st Place**, [CVPR Workshop Event-based Vision Competition](https://dsec.ifi.uzh.ch/cvpr-2021-competition-results/) (2021).
 - **Excellent Research Award (우수연구상)** — Best Ph.D. Dissertation, GIST (2021).
+
+`Patents` _3 patent families (2 granted: US & KR)_
+
+- **US 12,725,434 B2** (Granted, Sep 2026) · **US20260369085A1** (Cont., Nov 2026) · **KR 2024-0193383** — _Method and apparatus for analyzing pathological slide images_ (Lunit). [[US Granted](https://patents.google.com/patent/US12725434B2/en) | [US Cont.](https://patents.google.com/patent/US20260369085A1/en) | [PDFs](/publications/#patents)]
+- **KR 2024-0018904** (Filed, Feb 2024) — _Method and apparatus for analyzing IHC stained images using an AI model_ (Lunit). [[PDF](/assets/pdf/Patent_KR_2024-0018904_Lunit_IHC.pdf)]
+- **KR 10-2366187** (Granted, Feb 2022) — _Method and apparatus for generating super-resolved intensity images_ (GIST). [[PDF](/assets/pdf/Patent_KR_102366187_GIST_2022.pdf)]
 
 Feel free to explore my [CV](/cv/), [GitHub](https://github.com/smmmmi), [Google Scholar](https://scholar.google.com/citations?user=NNvELCcAAAAJ), [ORCID](https://orcid.org/0000-0002-5883-3844), and [Scopus](https://www.scopus.com/authid/detail.uri?authorId=40461500600) profiles for more details about my research and contributions.
