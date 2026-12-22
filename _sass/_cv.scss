@@ -39,7 +39,9 @@ a.btncv:hover {
 
 p.location {
   font-size: 0.7rem;
-  white-space: nowrap;
+  white-space: normal;
+  word-break: break-word;
+  margin-top: 0.35rem;
 }
 
 i.iconlocation {
