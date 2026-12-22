@@ -58,7 +58,7 @@ My north star is enhancing business efficiency and ensuring sustainable growth i
 
 `Patents` _3 patent families (2 granted: US & KR)_
 
-- **US 12,725,434 B2** (Granted, Sep 2026) · **US20260369085A1** (Cont., Nov 2026) · **KR 2024-0193383** — _Method and apparatus for analyzing pathological slide images_ (Lunit). [[US Granted](https://patents.google.com/patent/US12725434B2/en) | [US Cont.](https://patents.google.com/patent/US20260369085A1/en) | [PDFs](/publications/#patents)]
+- **US 12,725,434 B2** (Granted, Sep 2026) · **US20260369085A1** (Cont., Nov 2026) · **KR 2024-0193383** — _Method and apparatus for analyzing pathological slide images_ (Lunit). [[US Granted](https://patents.google.com/patent/US12725434B2/en) · [US Cont.](https://patents.google.com/patent/US20260369085A1/en) · [PDFs](/publications/#patents)]
 - **KR 2024-0018904** (Filed, Feb 2024) — _Method and apparatus for analyzing IHC stained images using an AI model_ (Lunit). [[PDF](/assets/pdf/Patent_KR_2024-0018904_Lunit_IHC.pdf)]
 - **KR 10-2366187** (Granted, Feb 2022) — _Method and apparatus for generating super-resolved intensity images_ (GIST). [[PDF](/assets/pdf/Patent_KR_102366187_GIST_2022.pdf)]
 
