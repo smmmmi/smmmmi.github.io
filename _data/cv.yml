@@ -148,7 +148,7 @@
         - "Architecting early-stage ventures — <em>Jichim AI</em> (career navigation &amp; potential mapping) and <em>Seoul Loop</em> (hyper-local fashion micro-rental)"
     - title: Open Source
       items:
-        - "Maintained widely referenced GitHub repositories from CVPR/TPAMI/AAAI papers: se-cff (52⭐), e2sri (50⭐), dbmsolver (10⭐), hobs (2⭐), and falcon (2⭐) — 115+ stars combined"
+        - 'Maintained widely referenced GitHub repositories from CVPR/TPAMI/AAAI papers: <a href="https://github.com/yonseivnl/se-cff">se-cff</a> (52⭐), <a href="https://github.com/gistvision/e2sri">e2sri</a> (50⭐), <a href="https://github.com/snumprlab/dbmsolver">dbmsolver</a> (10⭐), <a href="https://github.com/snumprlab/hobs">hobs</a> (2⭐), and <a href="https://github.com/snumprlab/falcon">falcon</a> (2⭐) — 115+ stars combined'
 
 - title: Teaching
   type: time_table
